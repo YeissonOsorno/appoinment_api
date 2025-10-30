@@ -1,13 +1,13 @@
 
 import './App.css'
 import { BrowserRouter, Routes, Route } from 'react-router-dom'
-import { Login } from '@/pages/Login'
+import DoctorsPage from '@/pages/DoctorsPage'
 function App() {
   
   return (
     <BrowserRouter>
       <Routes>
-        <Route path="/" element={<Login />} />
+        <Route path="/" element={<DoctorsPage />} />
       </Routes>
     </BrowserRouter>
     
